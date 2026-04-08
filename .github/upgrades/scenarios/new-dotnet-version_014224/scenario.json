@@ -3,7 +3,7 @@
   "operationId": "014224bf-216a-41a7-8c6c-ca652ba4a548",
   "description": "Upgrade solution or project to new version of .NET",
   "startTime": "2026-04-07T13:49:19.2766784Z",
-  "lastUpdateTime": "2026-04-07T14:56:09.854488Z",
+  "lastUpdateTime": "2026-04-08T08:07:34.5425223Z",
   "stage": "Execution",
   "properties": {
     "SelectedScenarioStrategy": "AllAtOnce",

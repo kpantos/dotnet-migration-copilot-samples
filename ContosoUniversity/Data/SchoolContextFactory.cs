@@ -1,17 +1,16 @@
 using Microsoft.EntityFrameworkCore;
-using System.Configuration;
 
 namespace ContosoUniversity.Data
 {
+    // Note: This factory is deprecated and no longer used.
+    // SchoolContext is now injected via dependency injection in ASP.NET Core.
+    // Keeping this file for reference only.
     public static class SchoolContextFactory
     {
         public static SchoolContext Create()
         {
-            var connectionString = ConfigurationManager.ConnectionStrings["DefaultConnection"].ConnectionString;
-            var optionsBuilder = new DbContextOptionsBuilder<SchoolContext>();
-            optionsBuilder.UseSqlServer(connectionString);
-            
-            return new SchoolContext(optionsBuilder.Options);
+            // This method is deprecated - use dependency injection instead
+            throw new System.NotImplementedException("Use dependency injection to get SchoolContext");
         }
     }
 }
